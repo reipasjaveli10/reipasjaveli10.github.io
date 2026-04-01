@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reipas ja Veli Oy</title>
+<style>
+/* Базовые стили */
+body {
+    background-color: #111;
+    color: #eee;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    scroll-behavior: smooth;
+}
+header {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://picsum.photos/1600/900?office,building') center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    position: relative;
+}
+header h1 {font-size: 3em; margin: 0;}
+header p {font-size: 1.4em; margin-top: 8px;}
+section {padding: 60px 20px; opacity: 0; transform: translateY(40px); transition: all 0.8s ease;}
+section.visible {opacity:1; transform: translateY(0);}
+.section-title {text-align:center; font-size: 2em; color: #ffcc00; margin-bottom: 30px;}
+p {margin-bottom: 20px; font-size: 1.1em; line-height: 1.6;}
+.flex-center {display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;}
+.card {
+    background: linear-gradient(145deg, #222, #1a1a1a);
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 350px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 35px rgba(0,0,0,0.7);
+}
+.card img {width: 100%; border-radius: 10px; margin-bottom: 15px;}
+form {
+    max-width: 450px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+input, button {
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: none;
+    font-size: 1em;
+}
+input {background: #333; color: #fff;}
+input::placeholder {color: #aaa;}
+button {
+    background: linear-gradient(90deg, #ffcc00, #ffaa00);
+    color: #111;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+button:hover {
+    background: linear-gradient(90deg, #ffaa00, #ffcc00);
+}
+.error {color: #ff6666; margin-bottom: 15px;}
+.success {color: #66ff99; margin-bottom: 15px;}
+footer {
+    background: #000;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+}
+a {color: #ffcc00; text-decoration: none;}
+a:hover {text-decoration: underline;}
+nav {
+    position: fixed;
+    top:0;
+    width: 100%;
+    background: rgba(0,0,0,0.8);
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px 0;
+    z-index: 1000;
+}
+nav a {color:#ffcc00; font-weight:bold; transition: color 0.3s ease;}
+nav a:hover {color:#ffffff;}
+</style>
+</head>
+<body>
+
+<nav>
+    <a href="#about">Keitä olemme</a>
+    <a href="#mission">Missio</a>
+    <a href="#services">Palvelumme</a>
+    <a href="#advantages">Edut</a>
+    <a href="#why-us">Miksi valita meidät</a>
+    <a href="#contact">Ota yhteyttä</a>
+</nav>
+
+<header>
+<div>
+<h1>Reipas ja Veli Oy</h1>
+<p>Huippuluokan liike- ja kiinteistökonsultointi</p>
+</div>
+</header>
+
+<section id="about">
+<h2 class="section-title">Keitä olemme</h2>
+<p>Reipas ja Veli Oy tarjoaa kokonaisvaltaisia ratkaisuja kiinteistöjen hallinnasta liiketoiminnan konsultointiin. Yhdistämme strategisen ajattelun ja käytännön osaamisen, jotta asiakkaamme voivat saavuttaa kestäviä ja kannattavia tuloksia.</p>
+</section>
+
+<section id="mission">
+<h2 class="section-title">Missio ja arvot</h2>
+<div class="flex-center">
+<div class="card">
+    <img src="https://picsum.photos/400/300?building,real-estate" alt="Luotettavuus">
+    <h3>Luotettavuus</h3>
+    <p>Tarjoamme rehellistä ja avointa palvelua, joka rakentaa pitkäaikaisia suhteita.</p>
+</div>
+<div class="card">
+    <img src="https://picsum.photos/400/300?office,team" alt="Innovatiivisuus">
+    <h3>Innovatiivisuus</h3>
+    <p>Etsimme uusia ratkaisuja ja ajatuksia liiketoiminnan kilpailukyvyn parantamiseksi.</p>
+</div>
+<div class="card">
+    <img src="https://picsum.photos/400/300?marketing,business" alt="Ammatillisuus">
+    <h3>Ammatillisuus</h3>
+    <p>Kokenut tiimimme tarjoaa yrityksille asiantuntevaa tukea ja neuvontaa.</p>
+</div>
+</div>
+</section>
+
+<section id="services">
+<h2 class="section-title">Palvelumme</h2>
+<div class="flex-center">
+<div class="card">
+    <img src="https://picsum.photos/400/300?real-estate,office" alt="Kiinteistökonsultointi">
+    <h3>Kiinteistökonsultointi</h3>
+    <p>Hankinta, myynti ja hallinnointi – löydä oikeat ratkaisut sijoituksiisi helposti ja luotettavasti.</p>
+</div>
+<div class="card">
+    <img src="https://picsum.photos/400/300?business,meeting" alt="Liiketoiminnan hallinta">
+    <h3>Liiketoiminnan hallinta</h3>
+    <p>Strateginen suunnittelu, operatiivinen tuki ja prosessien kehitys yrityksesi menestykseen.</p>
+</div>
+<div class="card">
+    <img src="https://picsum.photos/400/300?marketing,advertising" alt="Markkinointi">
+    <h3>Markkinointi</h3>
+    <p>Kohdennetut ja tulokselliset markkinointiratkaisut brändisi kasvattamiseen.</p>
+</div>
+</div>
+</section>
+
+<section id="advantages">
+<h2 class="section-title">Edut</h2>
+<div class="flex-center">
+<div class="card">
+    <img src="https://picsum.photos/400/300?office,teamwork" alt="Nopeat ratkaisut">
+    <h3>Nopeat ratkaisut</h3>
+    <p>Tarjoamme tehokkaita ja konkreettisia ratkaisuja nopeasti ja luotettavasti.</p>
+</div>
+<div class="card">
+    <img src="https://picsum.photos/400/300?consulting,business" alt="Asiantuntemus">
+    <h3>Asiantuntemus</h3>
+    <p>Tiimillämme on pitkä kokemus kiinteistö- ja liiketoimintakonsultoinnista.</p>
+</div>
+<div class="card">
+    <img src="https://picsum.photos/400/300?strategy,office" alt="Kokonaisvaltainen palvelu">
+    <h3>Kokonaisvaltainen palvelu</h3>
+    <p>Tarjoamme palveluita aina strategisesta suunnittelusta käytännön toteutukseen.</p>
+</div>
+</div>
+</section>
+
+<section id="why-us">
+<h2 class="section-title">Miksi valita meidät?</h2>
+<p>Täydellinen yhdistelmä osaamista, innovointia ja asiantuntevaa palvelua — suunniteltu auttamaan sinua menestymään.</p>
+<p>Pyrimme aina siihen, että asiakkaamme saavat ratkaisuja, jotka ovat sekä käytännöllisiä että kannattavia.</p>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Ota yhteyttä</h2>
+<p>Sähköposti: <a href="mailto:box@reipasjaveli.org">box@reipasjaveli.org</a></p>
+<p>Osoite: Perkontie 6, 03250 Ojakkala, Uusimaa, Suomi</p>
+<form id="contactForm">
+    <input type="text" id="name" placeholder="Nimi" required>
+    <input type="email" id="email" placeholder="Sähköposti" required>
+    <input type="tel" id="phone" placeholder="Puhelin (valinnainen)">
+    <div class="error" id="errorMsg" style="display:none;"></div>
+    <div class="success" id="successMsg" style="display:none;"></div>
+    <button type="submit">Lähetä viesti</button>
+</form>
+</section>
+
+<footer>© 2026 Reipas ja Veli Oy · Kaikki oikeudet pidätetään</footer>
+
+<script>
+// Анимация появления при скролле
+const sections = document.querySelectorAll('section');
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add('visible');
+        }
+    });
+},{threshold:0.2});
+sections.forEach(sec => observer.observe(sec));
+
+// Форма обратной связи
+const form = document.getElementById('contactForm');
+const errorMsg = document.getElementById('errorMsg');
+const successMsg = document.getElementById('successMsg');
+
+form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    errorMsg.style.display = 'none';
+    successMsg.style.display = 'none';
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    if (!name || !email) {
+        errorMsg.textContent = 'Täytä kaikki pakolliset kentät.';
+        errorMsg.style.display = 'block';
+        return;
+    }
+    const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,}$/i;
+    if (!email.match(emailPattern)) {
+        errorMsg.textContent = 'Anna kelvollinen sähköposti.';
+        errorMsg.style.display = 'block';
+        return;
+    }
+    successMsg.textContent = 'Viesti on lähetetty onnistuneesti!';
+    successMsg.style.display = 'block';
+    form.reset();
+});
+</script>
+
+</body>
+</html>
